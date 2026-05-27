@@ -1,0 +1,37 @@
+# Environment variables (NEVER commit this)
+.env
+
+# Documentation / project definition (local only)
+*.md
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Whisper model cache
+*.pt
+
+# Audio temp files
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# SQLite (if ever used)
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Colab checkpoints
+.ipynb_checkpoints/
