@@ -6,8 +6,8 @@ fastapi==0.115.0
 uvicorn==0.30.6
 python-multipart==0.0.9
 
-# Speech-to-Text (Whisper)
-openai-whisper==20231117
+# Speech-to-Text (Whisper) - install via pip install git+https://github.com/openai/whisper.git
+openai-whisper
 
 # Audio Processing
 librosa==0.10.2
@@ -25,6 +25,3 @@ pydantic-settings==2.5.2
 # Colab + Ngrok
 pyngrok==7.2.0
 nest-asyncio==1.6.0
-
-# PyTorch (pre-installed in Colab, included here for reference)
-# torch==2.4.1

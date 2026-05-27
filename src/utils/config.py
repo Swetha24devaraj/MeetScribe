@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     """Application settings loaded from .env file and environment variables."""
 
     groq_api_key: str
-    groq_model: str = "llama3-70b-8192"
+    groq_model: str = "llama-3.3-70b-versatile"
     ngrok_auth_token: str = ""
     whisper_model_size: str = "small"
     max_audio_duration_minutes: int = 30
